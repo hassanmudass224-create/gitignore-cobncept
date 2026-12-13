@@ -1,0 +1,1 @@
+print("concept of gitignore")
